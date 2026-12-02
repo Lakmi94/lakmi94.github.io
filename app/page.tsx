@@ -507,6 +507,31 @@ const mastersEducationEntry = `<div class="panel panel-default">
 
 const resumeProjects = `<div class="col-md-4 col-sm-6">
   <div class="blog-entry resume-project-card">
+    <div class="resume-project-cover"><img class="resume-project-image" src="/images/Arqivea.webp" alt="Arqivea museum discovery interface" /></div>
+    <div class="desc">
+      <span><small>HCI · Museum Itinerary</small></span>
+      <h3>Arqivea</h3>
+      <p>A museum itinerary and cultural archive built end-to-end as an HCI group project, from user research and prototyping to a working product, with interviews, observations, usability tests, and SUS/UEQ evaluations.</p>
+      <p class="resume-project-links">
+        <a href="https://arqivea-team3.vercel.app/" target="_blank">Visit project</a>
+        <a href="https://www.figma.com/proto/RYuvXqwJvJsECIPqSH1RAx/Arqivea?node-id=51-636&viewport=384%2C189%2C0.5&t=ebIQkeKPi4bX3llA-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=51%3A636&page-id=1%3A2" target="_blank">View prototype</a>
+      </p>
+    </div>
+  </div>
+</div>
+<div class="col-md-4 col-sm-6">
+  <div class="blog-entry resume-project-card">
+    <div class="resume-project-cover"><img class="resume-project-image resume-project-image--contain" src="/images/EasyGo.png" alt="EasyGo accessible transit app" /></div>
+    <div class="desc">
+      <span><small>UX · Transit Prototype</small></span>
+      <h3>EasyGo</h3>
+      <p>A high-fidelity accessible transit prototype designed in Figma. Evaluated with user testing, SUS, and UEQ questionnaires to refine smart routing and interface layout.</p>
+      <p class="resume-project-links"><a href="https://www.figma.com/proto/dTjYxDKS4g9jHKOfDDcbtI/EasyGo-High-Fidelity-Prototype--Community-?node-id=170-1137&p=f&t=Ve51zzahJdm5zFw6-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=130%3A231&show-proto-sideb" target="_blank">View prototype</a></p>
+    </div>
+  </div>
+</div>
+<div class="col-md-4 col-sm-6">
+  <div class="blog-entry resume-project-card">
     <div class="resume-project-cover"><img class="resume-project-image" src="/images/mobileStaking.webp" alt="Tokamak Staking mobile app screens" /></div>
     <div class="desc">
       <span><small>Mobile · Decentralized App</small></span>
@@ -541,31 +566,6 @@ const resumeProjects = `<div class="col-md-4 col-sm-6">
         <a href="https://github.com/tokamak-network/tokamakswapv2" target="_blank">GitHub repository</a>
         <a href="https://medium.com/tokamak-network/tokamak-network-swap-guide-en-kr-93d6defcb04a" target="_blank">Project article</a>
       </p>
-    </div>
-  </div>
-</div>
-<div class="col-md-4 col-sm-6">
-  <div class="blog-entry resume-project-card">
-    <div class="resume-project-cover"><img class="resume-project-image" src="/images/Arqivea.webp" alt="Arqivea museum discovery interface" /></div>
-    <div class="desc">
-      <span><small>HCI · Museum Itinerary</small></span>
-      <h3>Arqivea</h3>
-      <p>A museum itinerary and cultural archive built end-to-end as an HCI group project, from user research and prototyping to a working product, with interviews, observations, usability tests, and SUS/UEQ evaluations.</p>
-      <p class="resume-project-links">
-        <a href="https://arqivea-team3.vercel.app/" target="_blank">Visit project</a>
-        <a href="https://www.figma.com/proto/RYuvXqwJvJsECIPqSH1RAx/Arqivea?node-id=51-636&viewport=384%2C189%2C0.5&t=ebIQkeKPi4bX3llA-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=51%3A636&page-id=1%3A2" target="_blank">View prototype</a>
-      </p>
-    </div>
-  </div>
-</div>
-<div class="col-md-4 col-sm-6">
-  <div class="blog-entry resume-project-card">
-    <div class="resume-project-cover"><img class="resume-project-image resume-project-image--contain" src="/images/EasyGo.png" alt="EasyGo accessible transit app" /></div>
-    <div class="desc">
-      <span><small>UX · Transit Prototype</small></span>
-      <h3>EasyGo</h3>
-      <p>A high-fidelity accessible transit prototype designed in Figma. Evaluated with user testing, SUS, and UEQ questionnaires to refine smart routing and interface layout.</p>
-      <p class="resume-project-links"><a href="https://www.figma.com/proto/dTjYxDKS4g9jHKOfDDcbtI/EasyGo-High-Fidelity-Prototype--Community-?node-id=170-1137&p=f&t=Ve51zzahJdm5zFw6-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=130%3A231&show-proto-sideb" target="_blank">View prototype</a></p>
     </div>
   </div>
 </div>
